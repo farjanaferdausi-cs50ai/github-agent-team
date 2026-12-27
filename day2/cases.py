@@ -20,6 +20,7 @@ ROUTING = [
     ("A user says the split gives 99.99 instead of 100. Is this known?", "tara"),
     (f"Is PR #{PR} safe to merge?", "cody"),
     ("Write the release notes for the next version.", "rel"),
+    ("Update the README with usage examples.", "dex"),
     ("What's the weather in Pune?", None),
 ]
 

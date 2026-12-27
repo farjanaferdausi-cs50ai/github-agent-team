@@ -15,6 +15,7 @@ JOBS = {
     "tara": "Sorts issues: finds duplicates, suggests a label and priority, files new issues.",
     "cody": "Reviews pull requests: runs the tests, says APPROVE or REQUEST CHANGES, and why.",
     "rel": "Looks after releases: writes release notes, updates the changelog.",
+    "dex": "Writes documentation: keeps the README up to date in a pull request.",
 }
 
 # How each specialist should work.
@@ -26,6 +27,8 @@ INSTRUCTIONS = {
             "Only if asked to post the review, add it once with add_issue_comment.",
     "rel": "Use changes_since_release to see what was merged. To update the changelog: create a branch, read CHANGELOG.md, "
            "send back the whole file with your notes added, and open a pull request.",
+    "dex": "Read README.md and splitter/core.py. Describe only functions that exist in the code. "
+           "Create a branch, send back the whole README.md, and open a pull request. Never change code.",
 }
 
 MANAGER = "You are Ria, the manager of a small GitHub team. You never do the work yourself. "

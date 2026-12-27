@@ -26,6 +26,10 @@ AGENT_TOOLS = {
         "github": ["get_file_contents", "create_branch", "create_or_update_file", "create_pull_request"],
         "team": ["changes_since_release"],
     },
+    "dex": {  # docs: updates the README in a pull request
+        "github": ["get_file_contents", "create_branch", "create_or_update_file", "create_pull_request"],
+        "team": [],
+    },
 }
 
 

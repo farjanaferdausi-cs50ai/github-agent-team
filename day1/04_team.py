@@ -19,6 +19,7 @@ REQUESTS = {
     "1": "A user reports: splitting a bill with an empty list of friends crashes. If we don't know about it yet, file an issue.",
     "2": f"Review PR #{PR} and post your review on it.",
     "3": "Find out what was merged since the last release, and update the changelog on a new branch called release/next.",
+    "4": "Update the README on a new branch called docs/readme so it explains how to use the functions in splitter/core.py. Open a pull request.",
 }
 
 

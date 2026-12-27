@@ -85,3 +85,11 @@ The code behind it is in `agents/guard.py`.
 | `team` | `server/team_tools.py`, our own (local, MCP SDK version 2) | Only the gaps: `run_pr_tests`, `pr_risk_report`, `changes_since_release` |
 
 Each specialist loads only its own tools. The list is `AGENT_TOOLS` in `agents/connections.py`.
+
+## My additions
+
+Base code: [Srikanthdongalajsr/github-agent-team](https://github.com/Srikanthdongalajsr/github-agent-team), from the Codebasics Build Lab.
+
+- I added **Dex**, a documentation specialist who updates the README through a pull request.
+- I added a routing eval for Dex in `day2/cases.py`.
+- My eval result on 27 December 2026: **13/13 passed**.
