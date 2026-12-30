@@ -1,4 +1,35 @@
-# github-agent-team: a GitHub team of AI agents
+# 🤖 Multi-Agent GitHub Team
+
+A team of AI agents that helps maintain a GitHub repository, built with MCP and LangChain in the Codebasics Build Lab.
+
+## Why this project
+
+**Problem:** Triaging issues, reviewing pull requests and updating documents takes a maintainer's time.
+
+**Solution:** A manager agent sends each task to a specialist.
+
+**Benefit:** Routine checks are automated, while people stay in control of risky actions.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    U[Maintainer] --> R[Ria: manager]
+    R --> T[Tara: issues]
+    R --> C[Cody: code review]
+    R --> L[Rel: releases]
+    R --> D[Dex: docs]
+    T & C & L & D --> M[MCP servers]
+    M --> G[(GitHub)]
+```
+
+## Safety and quality
+
+- Budget limits on turns, tokens and time
+- Human approval before comments and merges in the safe team
+- Untrusted GitHub text is labelled to resist prompt injection
+- 13/13 evals passed on 27 December 2026
+
 
 A team of AI agents that looks after a real GitHub repo.
 - **Ria** (manager) routes the work.
