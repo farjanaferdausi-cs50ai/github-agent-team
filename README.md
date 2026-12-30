@@ -1,5 +1,9 @@
 # 🤖 Multi-Agent GitHub Team
 
+![Multi-Agent GitHub Team](docs/banner.png)
+
+**Practice app the agents worked on:** [my-bill-splitter](https://github.com/farjanaferdausi-cs50ai/my-bill-splitter)
+
 A team of AI agents that helps maintain a GitHub repository, built with MCP and LangChain in the Codebasics Build Lab.
 
 ## Why this project
